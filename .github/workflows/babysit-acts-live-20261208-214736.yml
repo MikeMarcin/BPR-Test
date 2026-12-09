@@ -1,0 +1,14 @@
+name: babysit-acts-live-20261208-214736
+on: pull_request
+permissions:
+  contents: read
+jobs:
+  required:
+    name: bpr-required-check
+    runs-on: ubuntu-latest
+    timeout-minutes: 1
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          if [ -f babysit-acts-live-20261208-214736/slow ]; then echo 'slow, past the timeout'; sleep 180; fi
+          echo done
