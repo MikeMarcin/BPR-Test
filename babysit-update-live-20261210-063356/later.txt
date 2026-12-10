@@ -1,6 +1,7 @@
 line 1 of the babysitting update course
 line 2 of the babysitting update course
 line 3 of the babysitting update course
+added by the pull request
 line 4 of the babysitting update course
 line 5 of the babysitting update course
 line 6 of the babysitting update course
